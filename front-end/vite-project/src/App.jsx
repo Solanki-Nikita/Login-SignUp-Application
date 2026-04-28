@@ -1,11 +1,12 @@
-import React from 'react'
+
 import {BrowserRouter , Routes, Route} from 'react-router-dom';
 import Login from '../componens/Login';
 import Register from './../componens/Registration';
+import './App.css';
 
 const App = () => {
   return (
-    <div>
+    <div className='auth-page'>
       <BrowserRouter>
           <Routes>
           <Route path='/login' element={<Login />} />

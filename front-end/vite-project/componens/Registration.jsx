@@ -35,31 +35,35 @@ const Registration = () => {
 
 
   return (
-    <div>
+    <div className='auth-card'>
       <h1>Registration Page</h1>
-      <form onSubmit={handleRegistrationSubmit}>
+      <form className="auth-form" onSubmit={handleRegistrationSubmit}>
+        <div className="form-group">
         <label htmlFor="username">UserName</label>
         <input type="text" 
         name="userName" 
         placeholder='Enter Your Name'
         value={registrationData.userName}
         onChange={handleRegistrationChange}/>
-        <br></br>
+        </div>
         
+        <div className="form-group">
         <label htmlFor="email">Email:</label>
         <input type="email" 
         name="email" 
         placeholder='Enter Your Email'
         value={registrationData.email}
         onChange={handleRegistrationChange}/>
-        <br></br>
- 
+        </div>
+        
+        <div className="form-group">
         <label htmlFor="password">Password:</label>
         <input type="password" 
         name="password" 
         placeholder='Enter Your Password'
         value={registrationData.password}
         onChange={handleRegistrationChange}/>   
+        </div>
 
         <br></br>
         <button type="submit">Register</button>

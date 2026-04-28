@@ -46,24 +46,24 @@ const Login = () => {
   }
 
   return (
-    <div>
+    <div className='auth-card'>
       <h1>Login Page</h1>
-      <form onSubmit={handleLoginSubmit}>
-         <div>
+      <form  className="auth-form"  onSubmit={handleLoginSubmit}>
+         <div  className="form-group" >
           <label htmlFor="username">UserName</label>
           <input type="text" name="userName" 
           placeholder='Enter Your Name'
           value={loginData.userName}
           onChange={handleLoginChange} required/>
         </div>
-        <div>
+        <div  className="form-group" >
           <label htmlFor="email">Email:</label>
           <input type="email" name="email" 
           placeholder='Enter Your Email'
           value={loginData.email}
           onChange={handleLoginChange} required/>
         </div>
-        <div>
+        <div  className="form-group" >
           <label htmlFor="password">Password:</label>
           <input type="password" name="password" 
           placeholder='Enter Your Password'
